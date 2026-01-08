@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b04ou081d7ycf"]
+
+[node name="PONG" type="Node2D"]
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 322.0
+offset_bottom = 221.0
+color = Color(1, 0.4842806, 0.9091126, 1)

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cq7wsx2xsopdc"]
+
+[ext_resource type="Script" uid="uid://bdurnmh1nug3a" path="res://padel.gd" id="1_ac11r"]
+[ext_resource type="Texture2D" uid="uid://dd68uy24gug1g" path="res://pong_assets/right_pallete.png" id="2_6ih36"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ltwco"]
+size = Vector2(8, 32)
+
+[node name="padel" type="CharacterBody2D"]
+script = ExtResource("1_ac11r")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_ltwco")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_6ih36")
